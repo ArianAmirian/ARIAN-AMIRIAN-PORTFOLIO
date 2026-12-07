@@ -7,7 +7,7 @@
 <meta name="description" content="Portfolio för Arian Amirian — Fullstack-utvecklare inom .NET och React.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -225,73 +225,165 @@
   </section>
 
   <!-- ===== PROJEKT ===== -->
-  <section class="project" id="projekt">
-    <h2 class="project__heading reveal">Projekt</h2>
-    <p class="project__kicker reveal">Hemsida</p>
-
-    <div class="mockup mockup--site reveal">
-      <div class="mockup__browserbar">
-        <span></span><span></span><span></span>
+  <section class="projects" id="projekt">
+    <div class="projects__intro">
+      <div class="reveal">
+        <p class="eyebrow eyebrow--dark">Utvalda projekt</p>
+        <h2 class="projects__heading">Projekt</h2>
       </div>
-      <img src="images/matkoll-site.jpg" alt="Skärmdump av Matkoll-hemsidan" class="mockup__screenshot">
+      <p class="projects__lead reveal">
+        Ett urval av det jag har byggt, från webbplatser och appdesign
+        till applikationer och spel i C#. Enkelt, genomtänkt och byggt
+        för att användas.
+      </p>
     </div>
 
-    <p class="project__kicker reveal">App</p>
+    <div class="projects__grid">
 
-    <div class="phone-carousel reveal">
-      <button class="phone-carousel__btn phone-carousel__btn--prev" id="phonePrev" aria-label="Föregående skärm">‹</button>
-      <div class="phone-carousel__track" id="phoneTrack">
-
-        <div class="phone">
-          <div class="phone__screen phone__screen--scan">
-            <span class="phone__logo">MAT<br>KÖLL</span>
-            <div class="phone__scanbox"></div>
-            <span class="phone__btn">Skanna</span>
+      <!-- Matkoll -->
+      <article class="project-card project-card--showcase reveal">
+        <div class="matkoll-scene">
+          <div class="matkoll-scene__room">
+            <img src="images/inredning-vardagsrum.webp" alt="" class="matkoll-scene__bg" loading="lazy">
+            <div class="browser matkoll-scene__browser">
+              <div class="browser__bar"><span></span><span></span><span></span></div>
+              <div class="mk-site" role="img" aria-label="Matkoll-hemsidan: Håll koll på maten hemma">
+                <div class="mk-site__nav">
+                  <span class="mk-logo"><i></i>Matkoll</span>
+                  <span class="mk-site__links"><span>Funktioner</span><span>Så funkar det</span><span>Miljö</span><span>Appen</span></span>
+                  <span class="mk-btn mk-btn--dark mk-btn--sm">Kom igång</span>
+                </div>
+                <div class="mk-site__hero">
+                  <div class="mk-site__copy">
+                    <span class="mk-site__badge">Mindre matsvinn, mer koll</span>
+                    <p class="mk-site__title">Håll koll på <em>maten</em> hemma.</p>
+                    <p class="mk-site__text">Skanna varorna när du kommer hem från affären. Matkoll påminner dig innan något går ut och ger dig en översikt över hela kylskåpet.</p>
+                    <div class="mk-site__ctas">
+                      <span class="mk-btn mk-btn--dark">Ladda ner appen</span>
+                      <span class="mk-btn mk-btn--ghost">Se hur det funkar</span>
+                    </div>
+                    <div class="mk-site__features">
+                      <span><b>Skanna</b>på några sekunder</span>
+                      <span><b>Påminn</b>innan det går ut</span>
+                      <span><b>Spara</b>pengar och mat</span>
+                    </div>
+                  </div>
+                  <div class="mk-site__card">
+                    <div class="mk-site__card-head"><b>Ditt kylskåp</b><span>Idag</span></div>
+                    <div class="mk-item"><i>🥬</i><b>Sallad<small>Går ut imorgon</small></b><span class="mk-bar"><span style="width:15%" class="is-low"></span></span></div>
+                    <div class="mk-item"><i>🥛</i><b>Mjölk<small>2 dagar kvar</small></b><span class="mk-bar"><span style="width:35%" class="is-mid"></span></span></div>
+                    <div class="mk-item"><i>🍞</i><b>Bröd<small>5 dagar kvar</small></b><span class="mk-bar"><span style="width:65%"></span></span></div>
+                    <div class="mk-item"><i>🧀</i><b>Ost<small>12 dagar kvar</small></b><span class="mk-bar"><span style="width:90%"></span></span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="matkoll-scene__kitchen">
+            <img src="images/inredning-kok.webp" alt="" class="matkoll-scene__bg" loading="lazy">
+            <div class="mk-phone" role="img" aria-label="Matkoll-appen med varor i kylskåpet och hur länge de håller">
+              <div class="mk-phone__status"><span>09:41</span><span>100%</span></div>
+              <p class="mk-phone__hello">Hej Arian</p>
+              <p class="mk-phone__sub">1 vara går ut imorgon</p>
+              <div class="mk-phone__summary"><b>4</b><span>varor i kylen</span><b>0 kr</b><span>slängt i veckan</span></div>
+              <ul class="mk-phone__list">
+                <li><i>🥬</i><b>Sallad<small>Imorgon</small></b><em class="is-urgent">1 d</em></li>
+                <li><i>🥛</i><b>Mjölk<small>Snart</small></b><em class="is-mid">2 d</em></li>
+                <li><i>🍞</i><b>Bröd<small>Färskt</small></b><em>5 d</em></li>
+              </ul>
+              <span class="mk-phone__scan">Skanna varor</span>
+            </div>
           </div>
         </div>
-
-        <div class="phone">
-          <div class="phone__screen phone__screen--menu">
-            <ul>
-              <li>Lista</li><li>Historik</li><li>Ny lista</li>
-              <li>Recept</li><li>Hjälp</li><li>Inställningar</li>
+        <div class="project-card__body project-card__body--split">
+          <div>
+            <p class="project-card__meta">Webb &amp; app · UX-design</p>
+            <h3 class="project-card__title">Matkoll</h3>
+          </div>
+          <div>
+            <p class="project-card__desc">
+              En hemsida och app som håller koll på maten hemma. Du skannar
+              varorna efter handlingen och får påminnelser innan de går ut,
+              statistik över matsvinn och en översikt över hela kylskåpet.
+            </p>
+            <ul class="project-card__tags">
+              <li>Figma</li><li>UX-design</li><li>HTML</li><li>CSS</li>
             </ul>
           </div>
         </div>
+      </article>
 
-        <div class="phone">
-          <div class="phone__screen phone__screen--profile">
-            <div class="phone__avatar"></div>
-            <strong>Milhouse Van-Houten</strong>
-            <span class="phone__label">Vänner/Familj</span>
-            <ul>
-              <li>Peter Larsson</li><li>Moe Szyslak</li>
-              <li>Kearney Zzyzwicz</li><li>Ingrid Ekström</li>
-            </ul>
+      <!-- The Gentleman -->
+      <article class="project-card reveal">
+        <div class="project-card__media project-card__media--poster">
+          <img src="images/the-gentleman.jpg" alt="Startskärmen i The Gentleman: en hög hatt och titeln Ett imperium byggt i det tysta" loading="lazy">
+        </div>
+        <div class="project-card__body">
+          <p class="project-card__meta">Spel · C# / .NET</p>
+          <h3 class="project-card__title">The Gentleman</h3>
+          <p class="project-card__desc">
+            Ett smygspel där du är en mästertjuv som ska ta diamanten utan att
+            vakterna ser dig. Finns som turbaserad terminalversion och som en
+            2D-version med stad, dag och natt, polis och kameror.
+          </p>
+          <ul class="project-card__tags">
+            <li>C#</li><li>.NET 10</li><li>Raylib</li><li>OOP</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Job Application Tracker -->
+      <article class="project-card reveal">
+        <div class="project-card__media project-card__media--dark">
+          <div class="terminal">
+            <div class="terminal__bar"><span></span><span></span><span></span><em>JobApplicationTracker</em></div>
+<pre class="terminal__body"><span class="t-gem">===== Job Application Tracker =====</span>
+1. Lägg till ny ansökan
+2. Visa alla ansökningar
+3. Filtrera efter status
+4. Sortera efter datum
+5. Visa statistik
+6. Uppdatera status
+<span class="t-dim">...</span>
+<span class="t-me">&gt;</span> <span class="t-cursor"></span></pre>
           </div>
         </div>
+        <div class="project-card__body">
+          <p class="project-card__meta">Konsolapp · C#</p>
+          <h3 class="project-card__title">Job Application Tracker</h3>
+          <p class="project-card__desc">
+            Ett program för att hålla koll på jobbansökningar: lägg till,
+            uppdatera status, filtrera, sortera och se statistik som antal
+            per status och genomsnittlig svarstid.
+          </p>
+          <ul class="project-card__tags">
+            <li>C#</li><li>LINQ</li><li>OOP</li><li>Git</li>
+          </ul>
+        </div>
+      </article>
 
-        <div class="phone">
-          <div class="phone__screen phone__screen--list">
-            <strong>Mina varor</strong>
-            <ul>
-              <li>Pågen Hamburgerbröd <em>✓</em></li>
-              <li>Arla Mild-kvarg (Vanilj) <em>✓</em></li>
-              <li>Wernerssons ost Rocky <em>✕</em></li>
-            </ul>
+      <!-- BUDDIE -->
+      <article class="project-card project-card--featured project-card--reverse reveal">
+        <div class="project-card__media">
+          <div class="browser">
+            <div class="browser__bar"><span></span><span></span><span></span></div>
+            <img src="images/buddie-site.jpg" alt="Skärmdump av Buddie-hemsidan" loading="lazy">
           </div>
         </div>
-
-        <div class="phone">
-          <div class="phone__screen phone__screen--error">
-            <strong>Oj!</strong>
-            <p>Det verkar som att något gick fel. Prova igen eller starta om appen.</p>
-            <span class="phone__btn">Försök igen</span>
-          </div>
+        <div class="project-card__body">
+          <p class="project-card__meta">Webbplats · Frontend</p>
+          <h3 class="project-card__title">Buddie</h3>
+          <p class="project-card__desc">
+            En lokalhjälp-tjänst där du kan boka en hjälpande hand från dina
+            grannar, till exempel vid flytt eller vardagssysslor. Du lägger
+            upp en förfrågan och väljer själv vem som får hjälpa dig.
+          </p>
+          <ul class="project-card__tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsiv design</li>
+          </ul>
         </div>
+      </article>
 
-      </div>
-      <button class="phone-carousel__btn phone-carousel__btn--next" id="phoneNext" aria-label="Nästa skärm">›</button>
     </div>
   </section>
 

@@ -39,24 +39,6 @@ if ('IntersectionObserver' in window) {
 }
 
 // =========================================================
-// TELEFON-KARUSELL: bläddra mellan app-skärmarna
-// =========================================================
-const track = document.getElementById('phoneTrack');
-const prevBtn = document.getElementById('phonePrev');
-const nextBtn = document.getElementById('phoneNext');
-
-function scrollByOnePhone(direction) {
-  const phone = track.querySelector('.phone');
-  if (!phone) return;
-  const gap = 20; // motsvarar CSS-gapet mellan telefonerna
-  const distance = phone.offsetWidth + gap;
-  track.scrollBy({ left: direction * distance, behavior: 'smooth' });
-}
-
-prevBtn.addEventListener('click', () => scrollByOnePhone(-1));
-nextBtn.addEventListener('click', () => scrollByOnePhone(1));
-
-// =========================================================
 // FOOTER: aktuellt år
 // =========================================================
 document.getElementById('year').textContent = new Date().getFullYear();
