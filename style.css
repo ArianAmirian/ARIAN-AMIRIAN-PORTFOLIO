@@ -885,6 +885,32 @@ img { max-width: 100%; display: block; }
   transition: transform .8s ease;
 }
 .project-card:hover .project-card__media--poster img { transform: scale(1.04); }
+.project-card__media--poster { position: relative; }
+.poster-title {
+  position: absolute;
+  top: 7%;
+  left: 6%;
+  display: flex;
+  flex-direction: column;
+  pointer-events: none;
+}
+.poster-title__name {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: clamp(1.6rem, 3.6vw, 2.6rem);
+  line-height: 1;
+  letter-spacing: .02em;
+  color: #e8b04a;
+  text-shadow: 0 3px 0 rgba(0, 0, 0, .35);
+}
+.poster-title__tag {
+  font-family: var(--font-label);
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: clamp(.62rem, 1.1vw, .8rem);
+  color: rgba(244, 239, 226, .75);
+  margin-top: .35rem;
+}
 
 /* --- webbläsarram runt skärmdumpar --- */
 .browser {
