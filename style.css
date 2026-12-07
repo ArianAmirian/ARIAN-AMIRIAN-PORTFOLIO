@@ -158,6 +158,52 @@ img { max-width: 100%; display: block; }
 }
 
 /* =========================================================
+   GLOBE INTRO (scroll-styrd, se globe.js)
+   ========================================================= */
+/* Wrappern ger scroll-sträckan; hero-sektionen inuti sitter fast (sticky)
+   tills animationen är klar och scrollar sedan iväg som vanligt. */
+.globe-intro {
+  position: relative;
+  height: 240vh;
+}
+.globe-intro .hero {
+  position: sticky;
+  top: 0;
+}
+
+/* Lagret med globen ligger ovanpå bilden; bakgrunden tonas bort av globe.js */
+.globe-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: rgba(16, 31, 51, var(--veil, 1));
+  pointer-events: none;
+}
+
+.globe-layer__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.globe-layer__caption {
+  position: absolute;
+  right: clamp(1.5rem, 6vw, 4rem);
+  bottom: 12vh;
+  text-align: right;
+  text-shadow: 0 2px 18px rgba(16,31,51,.8);
+}
+
+.globe-layer__place {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: clamp(2.2rem, 7vw, 4.5rem);
+  line-height: 1;
+}
+
+/* =========================================================
    HERO
    ========================================================= */
 .hero {
@@ -212,7 +258,7 @@ img { max-width: 100%; display: block; }
   position: absolute;
   bottom: 2rem; left: 50%;
   transform: translateX(-50%);
-  z-index: 2;
+  z-index: 4; /* över glob-lagret */
   font-size: 1.5rem;
   animation: bob 2s ease-in-out infinite;
 }

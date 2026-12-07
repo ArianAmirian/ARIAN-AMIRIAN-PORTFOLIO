@@ -14,7 +14,7 @@
 
   <!-- ===== NAVIGATION ===== -->
   <header class="nav" id="nav">
-    <a href="#hero" class="nav__logo">AA</a>
+    <a href="#globe" class="nav__logo">AA</a>
     <button class="nav__toggle" id="navToggle" aria-label="Öppna meny" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -27,16 +27,30 @@
     </nav>
   </header>
 
-  <!-- ===== HERO ===== -->
-  <section class="hero" id="hero">
-    <img src="images/hero.jpg" alt="Porträttbild av Arian Amirian" class="hero__img">
-    <div class="hero__overlay">
-      <p class="eyebrow">Fullstack-utvecklare · .NET &amp; React</p>
-      <h1 class="hero__title">Arian<br>Amirian</h1>
-      <p class="hero__subtitle">Portfolio</p>
-    </div>
-    <a href="#om-mig" class="scroll-cue" aria-label="Scrolla ner">↓</a>
-  </section>
+  <!-- ===== HERO + GLOB-INTRO =====
+       Hero-sektionen sitter fast (sticky) medan man scrollar genom wrappern.
+       Globen ligger ovanpå bilden och tonas bort, så att bilden och namnet
+       syns direkt när animationen är klar. -->
+  <div class="globe-intro" id="globe">
+    <section class="hero" id="hero">
+      <img src="images/hero.jpg" alt="Porträttbild av Arian Amirian" class="hero__img">
+      <div class="hero__overlay">
+        <p class="eyebrow">Fullstack-utvecklare · .NET &amp; React</p>
+        <h1 class="hero__title">Arian<br>Amirian</h1>
+        <p class="hero__subtitle">Portfolio</p>
+      </div>
+
+      <div class="globe-layer" id="globeLayer" aria-hidden="true">
+        <canvas class="globe-layer__canvas" id="globeCanvas"></canvas>
+        <div class="globe-layer__caption" id="globeCaption">
+          <p class="eyebrow">Baserad i</p>
+          <p class="globe-layer__place">Göteborg, Sverige</p>
+        </div>
+      </div>
+
+      <a href="#om-mig" class="scroll-cue" aria-label="Scrolla ner">↓</a>
+    </section>
+  </div>
 
   <!-- ===== OM MIG ===== -->
   <section class="about" id="om-mig">
@@ -304,5 +318,9 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-array@3/dist/d3-array.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-geo@3/dist/d3-geo.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+  <script src="globe.js"></script>
 </body>
 </html>
