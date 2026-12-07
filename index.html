@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Arian Amirian — Portfolio</title>
-<meta name="description" content="Portfolio för Arian Amirian — Frontend-utvecklare och musikproducent.">
+<meta name="description" content="Portfolio för Arian Amirian — Fullstack-utvecklare inom .NET och React.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -20,6 +20,7 @@
     </button>
     <nav class="nav__menu" id="navMenu">
       <a href="#om-mig">Om mig</a>
+      <a href="#kompetens">Kompetens</a>
       <a href="#erfarenhet">Erfarenhet</a>
       <a href="#projekt">Projekt</a>
       <a href="#kontakt">Kontakt</a>
@@ -30,7 +31,7 @@
   <section class="hero" id="hero">
     <img src="images/hero.jpg" alt="Porträttbild av Arian Amirian" class="hero__img">
     <div class="hero__overlay">
-      <p class="eyebrow">Frontend-utvecklare &amp; Systemutvecklare &amp; Musikproducent</p>
+      <p class="eyebrow">Fullstack-utvecklare · .NET &amp; React</p>
       <h1 class="hero__title">Arian<br>Amirian</h1>
       <p class="hero__subtitle">Portfolio</p>
     </div>
@@ -46,31 +47,129 @@
     <div class="about__content reveal">
       <h2 class="section-title">Kort om mig</h2>
       <p class="about__text">
-        Jag studerar systemutveckling på NBI/Handelsakademin.
-        Jag har erfarenhet av HTML, CSS, JavaScript, Figma och UX-design och
-        brinner för att skapa användarvänliga webbapplikationer med kreativitet.
+        Jag studerar systemutveckling på NBI/Handelsakademin och är
+        fullstack-utvecklare med fokus på .NET och React. Jag bygger allt från
+        säkra REST APIs och databaser till moderna, responsiva gränssnitt,
+        och tar gärna ett projekt hela vägen från idé till driftsatt lösning.
       </p>
       <ul class="skill-badges">
-        <li class="skill-badge skill-badge--html">HTML5</li>
-        <li class="skill-badge skill-badge--js">JS</li>
-        <li class="skill-badge skill-badge--css">CSS3</li>
+        <li class="skill-badge skill-badge--dotnet">.NET</li>
+        <li class="skill-badge skill-badge--csharp">C#</li>
+        <li class="skill-badge skill-badge--react">React</li>
+        <li class="skill-badge skill-badge--ts">TypeScript</li>
+        <li class="skill-badge skill-badge--sql">SQL</li>
       </ul>
     </div>
 
-    <div class="about__content about__content--music reveal">
-      <h2 class="section-title">Musikproduktion</h2>
-      <p class="about__text">
-        Jag är musikproducent och låtskrivare med erfarenhet av att skapa,
-        arrangera och producera musik inom olika genrer. Jag arbetar med
-        mixning, mastering och ljudteknik (engineering), vilket gör att jag
-        kan ta en låt från idé till färdig produktion med hög kvalitet.
-      </p>
-    </div>
-
     <blockquote class="pull-quote reveal">
-      Min styrka ligger i att kombinera teknisk kompetens med kreativitet,
-      vilket gör att jag kan bidra både i digitala projekt och i musikaliska produktioner.
+      Min styrka ligger i att kombinera en stabil backend med ett genomtänkt
+      användargränssnitt, så att helheten blir både robust och enkel att använda.
     </blockquote>
+  </section>
+
+  <!-- ===== KOMPETENS ===== -->
+  <section class="skills" id="kompetens">
+    <h2 class="section-title section-title--light reveal">Kompetens</h2>
+    <p class="skills__intro reveal">Det här kan jag göra för dig.</p>
+
+    <div class="skills__grid">
+      <article class="skill-card reveal">
+        <p class="skill-card__kicker">Grunden</p>
+        <h3 class="skill-card__title">Backend &amp; Arkitektur</h3>
+        <ul class="skill-card__list">
+          <li>REST APIs med .NET Core och Minimal APIs</li>
+          <li>Clean Architecture med tydlig separation of concerns</li>
+          <li>CQRS och MediatR för kommandon och frågor</li>
+          <li>Pipeline behaviours för validering, loggning och felhantering</li>
+          <li>DTOs och generiskt repository pattern</li>
+          <li>Inputvalidering med FluentValidation</li>
+        </ul>
+        <ul class="tech-chips">
+          <li>.NET Core</li><li>ASP.NET MVC</li><li>Minimal APIs</li><li>Blazor</li>
+          <li>Clean Architecture</li><li>CQRS</li><li>MediatR</li><li>FluentValidation</li>
+        </ul>
+      </article>
+
+      <article class="skill-card reveal">
+        <p class="skill-card__kicker">Säkerhet</p>
+        <h3 class="skill-card__title">Säkerhet &amp; Identitet</h3>
+        <ul class="skill-card__list">
+          <li>Användarhantering med ASP.NET Identity</li>
+          <li>JWT-autentisering med refresh tokens</li>
+          <li>Rollbaserad åtkomstkontroll (RBAC)</li>
+          <li>Tvåfaktorsautentisering (2FA) med TOTP</li>
+          <li>Microsoft och Google Authenticator</li>
+          <li>OAuth 2.0 och säker API-design</li>
+        </ul>
+        <ul class="tech-chips">
+          <li>ASP.NET Identity</li><li>JWT</li><li>RBAC</li><li>2FA / TOTP</li><li>OAuth 2.0</li>
+        </ul>
+      </article>
+
+      <article class="skill-card reveal">
+        <p class="skill-card__kicker">Data</p>
+        <h3 class="skill-card__title">Databaser &amp; Data Access</h3>
+        <ul class="skill-card__list">
+          <li>Databasdesign med ER-diagram och normalisering</li>
+          <li>Entity Framework Core som ORM</li>
+          <li>Effektiva LINQ-frågor</li>
+          <li>Relationer, index och transaktioner</li>
+          <li>SQL Server och SSMS</li>
+          <li>Grunderna i NoSQL</li>
+        </ul>
+        <ul class="tech-chips">
+          <li>SQL Server</li><li>EF Core</li><li>LINQ</li><li>SSMS</li><li>Migrations</li><li>Prisma</li>
+        </ul>
+      </article>
+
+      <article class="skill-card reveal">
+        <p class="skill-card__kicker">Gränssnitt</p>
+        <h3 class="skill-card__title">Frontend &amp; UX</h3>
+        <ul class="skill-card__list">
+          <li>Single Page Applications med React och TypeScript</li>
+          <li>Responsiv design med Tailwind CSS</li>
+          <li>Server state med TanStack Query</li>
+          <li>Global state med Zustand eller Redux</li>
+          <li>Formulär med React Hook Form och Zod</li>
+          <li>Autentisering med cookies och tokens</li>
+        </ul>
+        <ul class="tech-chips">
+          <li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>shadcn/ui</li>
+          <li>TanStack Query</li><li>Zustand</li><li>Zod</li><li>Figma</li>
+        </ul>
+      </article>
+
+      <article class="skill-card reveal">
+        <p class="skill-card__kicker">Leverans</p>
+        <h3 class="skill-card__title">DevOps &amp; Cloud</h3>
+        <ul class="skill-card__list">
+          <li>Versionshantering med Git och GitHub</li>
+          <li>CI/CD med GitHub Actions</li>
+          <li>Driftsättning på Azure App Service och Vercel</li>
+          <li>Säker hantering av miljövariabler och secrets</li>
+          <li>Projekthantering i Azure DevOps</li>
+          <li>Grundläggande Docker och containers</li>
+        </ul>
+        <ul class="tech-chips">
+          <li>Git</li><li>GitHub Actions</li><li>Azure</li><li>Azure DevOps</li>
+          <li>Vercel</li><li>Netlify</li><li>Docker</li>
+        </ul>
+      </article>
+
+      <article class="skill-card reveal">
+        <p class="skill-card__kicker">Tjänster</p>
+        <h3 class="skill-card__title">Integrationer</h3>
+        <ul class="skill-card__list">
+          <li>Backend-as-a-service med Supabase</li>
+          <li>Bildhantering med Cloudinary</li>
+          <li>Transaktionell e-post med Resend och MailKit</li>
+          <li>Datamodellering med Prisma</li>
+        </ul>
+        <ul class="tech-chips">
+          <li>Supabase</li><li>Cloudinary</li><li>Resend</li><li>MailKit</li>
+        </ul>
+      </article>
+    </div>
   </section>
 
   <!-- ===== ARBETSERFARENHET ===== -->
@@ -193,14 +292,9 @@
         <span>Arianamirian825@gmail.com</span>
       </a>
 
-      <a href="tel:0707620844" class="contact__row reveal">
-        <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>
-        <span>070-762 08 44</span>
-      </a>
-
-      <a href="https://instagram.com/motto.mp3" target="_blank" rel="noopener" class="contact__row reveal">
-        <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
-        <span>motto.mp3</span>
+      <a href="https://github.com/ArianAmirian" target="_blank" rel="noopener" class="contact__row reveal">
+        <svg class="contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+        <span>github.com/ArianAmirian</span>
       </a>
     </div>
   </section>
